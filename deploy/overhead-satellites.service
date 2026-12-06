@@ -14,6 +14,8 @@ ExecStart=/usr/bin/python3 -I @HOME@/projects/overhead-satellites/overhead_satel
 Nice=19
 CPUWeight=10
 IOSchedulingClass=idle
+# This kernel boots with cgroup_disable=memory, so MemoryMax does nothing here: LimitAS caps the process itself,
+# and OOMScoreAdjust makes this job, not Pi-hole, what the kernel kills first if memory ever runs out.
 LimitAS=1G
 OOMScoreAdjust=1000
 MemoryMax=512M
