@@ -22,6 +22,7 @@ import json
 import os
 import subprocess
 import sys
+import time
 import urllib.request
 from datetime import date, datetime, timedelta, timezone
 
@@ -265,6 +266,9 @@ def nightly(day=None):
 
 
 def main(argv):
+    # Commits carry the committer's UTC offset: keep the publisher's time zone out of the public history.
+    os.environ["TZ"] = "UTC"
+    time.tzset()
     command = argv[1] if len(argv) > 1 else ""
     today = datetime.now(timezone.utc).date().isoformat()
     if command == "nightly":
