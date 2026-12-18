@@ -1,10 +1,10 @@
 {
- "date": "2026-12-17",
- "commit": "f39638917f3b1a9f043669c73b6d17c5be6d6266",
+ "date": "2026-12-18",
+ "commit": "6357ae29112b70a7d8e8082acb341b90eec5bd50",
  "source": "celestrak",
- "objects": 16963,
- "starlink": 11147,
- "medianEpoch": "2026-12-16T12:18:36Z",
+ "objects": 16957,
+ "starlink": 11143,
+ "medianEpoch": "2026-12-17T13:13:47Z",
  "files": {
   "core": "elements/core.csv",
   "starlink": "elements/starlink.csv",
